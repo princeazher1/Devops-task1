@@ -1,0 +1,10 @@
+#!/bin/bash
+# Purpose: Testing Script
+# Date: 12/18/2025
+# Modification: 12/18/2025
+
+a='Hello World'
+NAME="Azhar"
+echo "Hello $NAME"
+
+echo $a

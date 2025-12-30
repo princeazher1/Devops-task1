@@ -1,0 +1,11 @@
+#!/bin/bash
+count=0
+num=10
+while [ $count -lt 10 ]
+do
+    echo "$num seconds left to stop this process"
+    sleep 1
+    num=`expr $num - 1`
+    count=`expr $count + 1`
+done
+echo "Process is stopped!!!"
